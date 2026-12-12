@@ -1,0 +1,72 @@
+
+/* =========================================
+   NUTRISCORE FOOD SEARCH - ADDITIONAL STYLES
+   ========================================= */
+
+/* FOOD SEARCH RESULT IMAGE */
+
+.fs-search-food-photo {
+  width: 100%;
+  height: 320px;
+  margin: 0 0 28px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #e7f5eb;
+  border: 1px solid #e1ece4;
+  box-shadow: 0 8px 24px rgba(20, 70, 45, 0.08);
+  position: relative;
+}
+
+.fs-search-food-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.4s ease;
+}
+
+.fs-search-food-photo:hover img {
+  transform: scale(1.035);
+}
+
+/* IMAGE LOADING / FALLBACK SUPPORT */
+
+.fs-search-food-photo > div {
+  width: 100%;
+  height: 100%;
+}
+
+.fs-search-food-photo img:not([src]),
+.fs-search-food-photo img[src=""] {
+  visibility: hidden;
+}
+
+/* HEALTHIER ALTERNATIVE ACTION CARD */
+
+.fs-alternative-action {
+  background: linear-gradient(140deg, #f0faf1, #ffffff);
+  border-color: #dcefe0;
+}
+
+.fs-alternative-action .fs-action-icon {
+  background: #dff3e4;
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 850px) {
+  .fs-search-food-photo {
+    height: 280px;
+  }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+  .fs-search-food-photo {
+    height: 220px;
+    border-radius: 14px;
+    margin-bottom: 20px;
+  }
+}

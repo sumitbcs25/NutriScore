@@ -1,0 +1,427 @@
+
+.food-details-page {
+  min-height: 100vh;
+  background: #f6f9f7;
+  color: #173d32;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Header */
+
+.details-header {
+  height: 75px;
+  padding: 0 5%;
+  background: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e5eee8;
+}
+
+.back-button {
+  background: #ffffff;
+  border: 1px solid #dce8df;
+  padding: 11px 18px;
+  border-radius: 25px;
+  color: #176b4d;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.back-button:hover {
+  background: #eaf6ee;
+}
+
+.details-brand {
+  font-size: 22px;
+  font-weight: 700;
+  color: #176b4d;
+}
+
+/* Main container */
+
+.details-container {
+  width: min(1250px, 92%);
+  margin: 30px auto;
+}
+
+/* Food overview */
+
+.food-overview {
+  display: grid;
+  grid-template-columns: 0.9fr 1.5fr;
+  gap: 30px;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.food-image-placeholder {
+  min-height: 280px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #dff2e5, #b8dfc4);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #176b4d;
+}
+
+.food-image-placeholder span {
+  font-size: 75px;
+}
+
+.food-image-placeholder p {
+  font-weight: 600;
+}
+
+.details-label {
+  color: #278f70;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.food-overview-info h1 {
+  font-size: clamp(28px, 4vw, 42px);
+  margin: 8px 0 15px;
+  color: #123f32;
+}
+
+.rating-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 18px;
+  border-radius: 30px;
+  background: #e0f5e6;
+  color: #176b4d;
+  font-weight: 700;
+  font-size: 19px;
+}
+
+.rating-badge span {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.food-category {
+  color: #667a70;
+  margin: 15px 0 22px;
+}
+
+.food-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.food-stat {
+  background: white;
+  padding: 16px 12px;
+  border-radius: 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  box-shadow: 0 3px 12px rgba(20, 70, 45, 0.04);
+}
+
+.food-stat strong {
+  font-size: 18px;
+}
+
+.food-stat span {
+  font-size: 11px;
+  color: #788b80;
+}
+
+/* Main grid */
+
+.details-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.85fr;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.details-card {
+  background: #ffffff;
+  border: 1px solid #e6eee8;
+  border-radius: 18px;
+  padding: 24px;
+  box-shadow: 0 4px 16px rgba(20, 70, 45, 0.035);
+}
+
+.details-card h2 {
+  font-size: 19px;
+  margin: 0;
+  color: #173d32;
+}
+
+.card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.card-heading span {
+  font-size: 12px;
+  color: #278f70;
+  background: #eaf6ee;
+  padding: 8px 12px;
+  border-radius: 20px;
+}
+
+/* Nutrition table */
+
+.nutrient-row {
+  min-height: 49px;
+  border-top: 1px solid #edf1ee;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.nutrient-name {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.nutrient-name span {
+  font-size: 18px;
+}
+
+.nutrient-row strong {
+  font-size: 14px;
+}
+
+/* Macronutrient chart */
+
+.macro-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.macro-chart {
+  width: 100%;
+  min-height: 240px;
+  margin-top: 12px;
+}
+
+.macro-legend {
+  display: grid;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.macro-legend div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.macro-legend div span {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.chart-note {
+  color: #7a8981;
+  font-size: 11px;
+  margin-top: 18px;
+  line-height: 1.6;
+}
+
+/* Portion calculator */
+
+.portion-card {
+  margin-bottom: 22px;
+}
+
+.portion-card > div:first-child p {
+  color: #788b80;
+  font-size: 13px;
+}
+
+.portion-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 22px 0;
+}
+
+.portion-controls button {
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 12px;
+  background: #e6f4e9;
+  color: #176b4d;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+.portion-controls button:hover {
+  background: #ccebd5;
+}
+
+.portion-controls input {
+  width: 90px;
+  padding: 11px;
+  border: 1px solid #dce8df;
+  border-radius: 10px;
+  font-size: 17px;
+  text-align: center;
+  outline: none;
+}
+
+.portion-controls select {
+  padding: 11px;
+  border: 1px solid #dce8df;
+  border-radius: 10px;
+  background: white;
+  color: #173d32;
+}
+
+.portion-result {
+  background: linear-gradient(120deg, #e5f8e8, #f2fbef);
+  border-radius: 15px;
+  padding: 22px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.portion-result > span {
+  color: #577464;
+  font-size: 13px;
+}
+
+.portion-result > strong {
+  font-size: 30px;
+  color: #176b4d;
+}
+
+.portion-macros {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 8px;
+  font-size: 12px;
+}
+
+/* Insights */
+
+.insights-card {
+  margin-bottom: 22px;
+}
+
+.insights-card h2 {
+  margin-bottom: 18px;
+}
+
+.insight-item {
+  padding: 14px 0;
+  border-top: 1px solid #edf1ee;
+}
+
+.insight-item strong {
+  font-size: 14px;
+}
+
+.insight-item p {
+  margin: 6px 0 0;
+  color: #718078;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.details-disclaimer {
+  background: #edf2ff;
+  color: #455b83;
+  border-radius: 12px;
+  padding: 15px 18px;
+  font-size: 12px;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+/* Loading and error */
+
+.details-message {
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  text-align: center;
+  padding: 25px;
+}
+
+.details-message button {
+  border: none;
+  border-radius: 25px;
+  padding: 12px 22px;
+  background: #278f70;
+  color: white;
+  cursor: pointer;
+}
+
+/* Responsive design */
+
+@media (max-width: 850px) {
+  .food-overview {
+    grid-template-columns: 1fr;
+  }
+
+  .food-image-placeholder {
+    min-height: 220px;
+  }
+
+  .details-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .details-container {
+    width: 94%;
+    margin: 18px auto;
+  }
+
+  .details-card {
+    padding: 17px;
+  }
+
+  .food-stat-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .food-stat {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .portion-controls {
+    gap: 7px;
+  }
+
+  .portion-controls input {
+    width: 65px;
+  }
+
+  .portion-macros {
+    gap: 10px;
+  }
+}
